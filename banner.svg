@@ -1,62 +1,28 @@
-<svg width="900" height="270" viewBox="0 0 900 270" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <!-- Deep Slate Background -->
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0A0F1C"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0A0F1C"/>
-    </linearGradient>
+<svg width="900" height="190" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Centered Floating Title: Muskan Gupta (Transparent Background, Solid Colors) -->
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="0,0; 0,-7; 0,0"
+      dur="3.4s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
+    />
+    <!-- Solid 3D Shadow Layer -->
+    <text x="453.5" y="91.5" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="62" font-weight="800" fill="#1E40AF" letter-spacing="1.2">Muskan Gupta</text>
+    <!-- Solid Main Text -->
+    <text x="450" y="88" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="62" font-weight="800" fill="#58A6FF" letter-spacing="1.2">Muskan Gupta</text>
+  </g>
 
-    <!-- Soft Center Spotlight -->
-    <radialGradient id="centerGlow" cx="50%" cy="46%" r="55%" fx="50%" fy="46%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0A0F1C" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Electric Cyan Name Gradient -->
-    <linearGradient id="nameGrad" x1="250" y1="80" x2="650" y2="165" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#E0F2FE"/>
-      <stop offset="40%" stop-color="#7DD3FC"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-
-    <!-- Thin Accent Divider Gradient -->
-    <linearGradient id="lineGrad" x1="250" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Card Canvas -->
-  <rect x="1" y="1" width="898" height="268" rx="16" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="1" y="1" width="898" height="268" rx="16" fill="url(#centerGlow)"/>
-
-  <!-- Top Eyebrow Pill -->
-  <rect x="358" y="34" width="184" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
-  <text x="450" y="50" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'Consolas', monospace" font-size="11" font-weight="600" fill="#7DD3FC" letter-spacing="2.2">FRONTEND DEVELOPER</text>
-
-  <!-- Centered 3D Stylized Name: Muskan Gupta -->
-  <text x="454" y="129" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#075985" opacity="0.65" letter-spacing="1">Muskan Gupta</text>
-  <text x="452" y="127" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#0284C7" opacity="0.8" letter-spacing="1">Muskan Gupta</text>
-  <text x="450" y="125" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="url(#nameGrad)" letter-spacing="1">Muskan Gupta</text>
-
-  <!-- Subtle Glowing Accent Line -->
-  <rect x="275" y="146" width="350" height="2" rx="1" fill="url(#lineGrad)"/>
-
-  <!-- Core Frontend Role & Stack -->
-  <text x="450" y="179" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#F1F5F9" letter-spacing="0.8">
-    React.js <tspan fill="#38BDF8"> • </tspan> Next.js <tspan fill="#38BDF8"> • </tspan> Modern Web Interfaces
+  <!-- Clean Centered Frontend Role & Stack -->
+  <text x="450" y="134" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#94A3B8" letter-spacing="0.8">
+    Frontend Developer <tspan fill="#58A6FF"> | </tspan> React.js <tspan fill="#58A6FF"> | </tspan> Next.js
   </text>
 
-  <!-- Supporting Technologies -->
-  <text x="450" y="209" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'Consolas', monospace" font-size="13" font-weight="500" fill="#94A3B8" letter-spacing="0.6">
-    JavaScript (ES6+)  ·  Tailwind CSS  ·  HTML5 &amp; CSS3  ·  C++
-  </text>
-
-  <!-- Bottom Minimal Tagline -->
-  <text x="450" y="241" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'Consolas', monospace" font-size="12" fill="#38BDF8" opacity="0.9" letter-spacing="0.5">
-    Crafting fast, responsive &amp; clean web experiences
+  <!-- Supporting Frontend Technologies -->
+  <text x="450" y="164" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'Consolas', monospace" font-size="13" font-weight="500" fill="#64748B" letter-spacing="0.6">
+    JavaScript (ES6+)  ·  Tailwind CSS  ·  HTML5 &amp; CSS3
   </text>
 </svg>
