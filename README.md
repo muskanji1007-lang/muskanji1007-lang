@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./banner.png?v=dream_code_v1" width="100%" alt="Muskan Gupta Banner" />
+<img src="./banner.svg?v=1" width="100%" alt="Muskan Gupta Banner" />
 
 <br/><br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Muskan+Gupta!+%F0%9F%91%8B;B.Tech+CSE+(Data+Science)+Student;Frontend+Developer+%26+UI+Enthusiast;Building+with+React%2C+Tailwind+%26+JavaScript;Turning+Curiosity+into+Clean+Code+%E2%9C%A8)](https://github.com/muskanji1007-lang)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Muskan+Gupta!+%F0%9F%91%8B;Frontend+Developer+%26+UI+Enthusiast;Building+with+React%2C+Next.js+%26+Tailwind+CSS;B.Tech+CSE+(Data+Science)+Student;Turning+Curiosity+into+Clean+Code+%E2%9C%A8)](https://github.com/muskanji1007-lang)
 
 <br/><br/>
 
@@ -36,7 +36,7 @@
 
 - 🎓 **B.Tech CSE (Data Science)** @ **AKGEC, Ghaziabad (AKTU)** (2025–2029)
 - 🚀 Built and deployed **5+ responsive web applications** with clean UI/UX and zero-downtime hosting on **Vercel**
-- 💻 Strong engineering focus on **React.js, JavaScript (ES6+), Tailwind CSS, HTML5 & CSS3**
+- 💻 Strong engineering focus on **React.js, Next.js, JavaScript (ES6+), Tailwind CSS, HTML5 & CSS3**
 - 🧠 Actively practicing Algorithmic Problem Solving & Data Structures in **C++**
 - 🛠️ Passionate about creating responsive, mobile-first, and user-friendly web interfaces
 - 📩 **muskanji1007@gmail.com** | Open to **Frontend & Web Development Collaborations**
@@ -57,6 +57,7 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=FFD62E" alt="Vite" />
 </p>
@@ -87,7 +88,7 @@
 ### 🏆 Academic Highlights & Focus
 
 - 🎓 **Undergraduate Scholar**: Pursuing **B.Tech CSE (Data Science)** at **Ajay Kumar Garg Engineering College (AKGEC)** (2025–2029).
-- 💻 **Frontend Engineering**: Built and deployed 5+ modern web applications live on **Vercel** with clean React & Tailwind architecture.
+- 💻 **Frontend Engineering**: Built and deployed 5+ modern web applications live on **Vercel** with clean React, Next.js & Tailwind architecture.
 - 🌐 **Hands-on Building**: Actively developing student-focused web tools and participating in college tech initiatives.
 - 🧠 **Problem Solving**: Strengthening core data structures and algorithmic fundamentals in **C++**.
 
