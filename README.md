@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner-hero.png" width="100%" alt="Muskan Gupta Banner" />
+<img src="./muskan-3d.svg" width="100%" alt="Muskan Gupta - Frontend Developer" />
 
 <br/>
 
