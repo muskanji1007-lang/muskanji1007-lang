@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./banner.svg?v=1" width="100%" alt="Muskan Gupta Banner" />
+<img src="./banner.svg?v=2" width="100%" alt="Muskan Gupta Banner" />
 
-<br/><br/>
+<br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Muskan+Gupta!+%F0%9F%91%8B;Frontend+Developer+%26+UI+Enthusiast;Building+with+React%2C+Next.js+%26+Tailwind+CSS;B.Tech+CSE+(Data+Science)+Student;Turning+Curiosity+into+Clean+Code+%E2%9C%A8)](https://github.com/muskanji1007-lang)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Muskan+Gupta!+%F0%9F%91%8B;Frontend+Developer+%26+UI+Enthusiast;Building+with+React%2C+Next.js+%26+Tailwind+CSS;B.Tech+CSE+(Data+Science)+Student;Turning+Curiosity+into+Clean+Code+%E2%9C%A8)](https://github.com/muskanji1007-lang)
 
 <br/><br/>
 
