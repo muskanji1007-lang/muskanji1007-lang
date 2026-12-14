@@ -1,0 +1,52 @@
+<svg width="900" height="205" viewBox="0 0 900 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Vibrant Multi-Color Front Face Gradient -->
+    <linearGradient id="colorful3D" x1="210" y1="40" x2="690" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="35%" stop-color="#818CF8"/>
+      <stop offset="70%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+
+    <!-- 3D Depth Shadow Gradient -->
+    <linearGradient id="depthGrad" x1="210" y1="40" x2="690" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="35%" stop-color="#3730A3"/>
+      <stop offset="70%" stop-color="#9D174D"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating Up-and-Down 3D Name (Transparent Background) -->
+  <g>
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      values="0,0; 0,-10; 0,0"
+      dur="3s"
+      repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
+    />
+
+    <!-- Multi-Layer 3D Extrusion -->
+    <text x="455" y="103" text-anchor="middle" font-family="'Segoe UI', 'Montserrat', system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="#0F172A" letter-spacing="1.5">Muskan Gupta</text>
+    <text x="454" y="102" text-anchor="middle" font-family="'Segoe UI', 'Montserrat', system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="url(#depthGrad)" opacity="0.65" letter-spacing="1.5">Muskan Gupta</text>
+    <text x="453" y="101" text-anchor="middle" font-family="'Segoe UI', 'Montserrat', system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="url(#depthGrad)" opacity="0.80" letter-spacing="1.5">Muskan Gupta</text>
+    <text x="452" y="100" text-anchor="middle" font-family="'Segoe UI', 'Montserrat', system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="url(#depthGrad)" opacity="0.90" letter-spacing="1.5">Muskan Gupta</text>
+    <text x="451" y="99" text-anchor="middle" font-family="'Segoe UI', 'Montserrat', system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="url(#depthGrad)" letter-spacing="1.5">Muskan Gupta</text>
+
+    <!-- Crisp Colorful Front Face -->
+    <text x="450" y="98" text-anchor="middle" font-family="'Segoe UI', 'Montserrat', system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" fill="url(#colorful3D)" letter-spacing="1.5">Muskan Gupta</text>
+  </g>
+
+  <!-- Centered Frontend Role & Stack -->
+  <text x="450" y="148" text-anchor="middle" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="19" font-weight="600" fill="#E2E8F0" letter-spacing="0.8">
+    Frontend Developer <tspan fill="#38BDF8"> • </tspan> React.js <tspan fill="#F472B6"> • </tspan> Next.js
+  </text>
+
+  <!-- Supporting Frontend Stack -->
+  <text x="450" y="180" text-anchor="middle" font-family="'Fira Code', 'JetBrains Mono', 'Consolas', monospace" font-size="13.5" font-weight="500" fill="#94A3B8" letter-spacing="0.5">
+    JavaScript (ES6+)  ·  Tailwind CSS  ·  HTML5 &amp; CSS3  ·  C++
+  </text>
+</svg>
