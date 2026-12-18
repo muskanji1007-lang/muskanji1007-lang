@@ -119,12 +119,16 @@
   </tr>
 </table>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117,161B22,0D1117&height=100&section=footer&stroke=58A6FF&strokeWidth=1" width="100%" alt="Footer Banner" />
+<p align="center">
+  <img align="center" src="https://media.tenor.com/ivIQbWI5qe8AAAAi/spider-man-no-way-home-marvel-studios.gif" width="300" alt="Spider-Men Pointing" />
+</p>
 
 <p align="center">
   <sub>Built with ⚡ by Muskan Gupta &bull; 2026</sub>
 </p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Rainbow Divider" />
 
 </div>
