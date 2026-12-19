@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./muskan-3d.svg?v=snow1" width="100%" alt="Muskan Gupta - Frontend Developer" />
+<img src="./muskan-3d-snow.svg" width="100%" alt="Muskan Gupta - Frontend Developer" />
 
 <br/>
 
